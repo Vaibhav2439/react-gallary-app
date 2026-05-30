@@ -107,33 +107,6 @@ function App() {
         className='bg-amber-400 cursor-pointer active:scale-85 text-sm rounded items-center text-black px-4 py-2 fon-semibold '
         >6</button>
 
-{/* 
-        <button onClick={()=>{
-         setindex(2)
-         setUserdata([])
-        }}>2</button>
-
-        <button onClick={()=>{
-         setindex(3)
-         setUserdata([])
-        }}>3</button>
-
-        <button onClick={()=>{
-         setindex(4)
-         setUserdata([])
-        }}>4</button>
-
-        <button onClick={()=>{
-         setindex(5)
-         setUserdata([])
-        }}>5</button>
-
-        <button onClick={()=>{
-         setindex(6)
-         setUserdata([])
-        }}>6</button> */}
-        
-        {/* <h4>Page {index}</h4> */}
       <button
       onClick={()=>{
        setindex(index+1)
